@@ -1,0 +1,188 @@
+body {
+  font-family: sans-serif; 
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+header {
+  background-image: url('https://images.pexels.com/photos/7708409/pexels-photo-7708409.jpeg'); 
+  background-size: cover;
+  background-position: center;
+  height: 150px; 
+  text-align: center;
+  color: white;
+  padding: 10px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-top: 30px; 
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 5px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  background-color: #0088ff;
+  margin: 0;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  width: 100vw; 
+  margin-left: calc(-50vw + 50%); 
+}
+
+
+nav ul li {
+  display: inline;
+  margin-right: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 30px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.pokemon-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 3rem;
+}
+
+.pokemon-card {
+  background-color: white;
+  margin: 10px;
+  padding: 20px;
+  width: 300px;
+  height: 380px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.pokemon-card img {
+  width: 100%;
+  height: auto;
+  max-width: 200px;
+  max-height: 200px;
+}
+
+.pokemon-card:hover {
+  transform: scale(1.05);
+}
+
+.pokemon-detail {
+  text-align: left;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.pokemon-detail img {
+  max-width: 300px;
+  max-height: 300px;
+  margin: 0 auto;
+  display: block;
+}
+
+.pokemon-detail h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.pokemon-detail p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin: 15px 0;
+}
+
+p strong {
+  font-weight: bold;
+}
+
+p em {
+  font-style: italic;
+}
+
+footer {
+  background-color: #1e3d58;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+footer p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Tamaños de la imagen y disposición */
+.thumbnail {
+  width: 800px;
+  height: 400px;
+}
+
+.pokemon-card img {
+  width: 300px;
+  height: 300px;
+}
+
+.main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+a:hover {
+  text-decoration: underline;
+}

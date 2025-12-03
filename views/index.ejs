@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéDex</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1>PokéDex</h1>
+      <p>Enciclopedia Pokémon Completa</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="/">Todos</a></li>
+        <% tipos.forEach(tipo => { %>
+          <li><a href="/tipo/<%= tipo %>"><%= tipo %></a></li>
+        <% }) %>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Pokémon Registrados</h2>
+    <div class="pokemon-cards">
+      <% pokemons.forEach(pokemon => { %>
+        <div class="pokemon-card">
+          <img src="<%= pokemon.imagen %>" alt="<%= pokemon.nombre %>">
+          <h3><%= pokemon.nombre %></h3>
+          <p><%= pokemon.numero %></p>
+          <a href="/pokemon/<%= pokemon.id %>">Ver más</a>
+        </div>
+      <% }) %>
+    </div>
+  </main>
+
+  <footer>
+    <p>Diseño de interfaces web © 2025 - Jhonaider Viera</p>
+  </footer>
+</body>
+</html>
